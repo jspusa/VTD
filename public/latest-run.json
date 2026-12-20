@@ -122,9 +122,9 @@
     }
   ],
   "run": {
-    "id": "d720d23a-3ae0-4954-8124-a1d8ccddeed1",
-    "startedAt": "2026-12-19T06:05:58.000Z",
-    "finishedAt": "2026-12-19T06:10:57.337Z",
+    "id": "e438ee76-18da-489f-8134-639641da6d46",
+    "startedAt": "2026-12-20T06:09:11.000Z",
+    "finishedAt": "2026-12-20T06:14:07.413Z",
     "options": {
       "zipCode": "10001",
       "headless": true,
@@ -165,11 +165,11 @@
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:07:26.971Z",
-        "startedAt": "2026-12-19T06:07:21.573Z",
+        "scrapedAt": "2026-12-20T06:10:26.050Z",
+        "startedAt": "2026-12-20T06:10:20.793Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:07:26.971Z"
+        "priceObservedAt": "2026-12-20T06:10:26.050Z"
       },
       {
         "id": "pair-01-own",
@@ -195,11 +195,11 @@
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:06:39.384Z",
-        "startedAt": "2026-12-19T06:06:33.575Z",
+        "scrapedAt": "2026-12-20T06:09:54.165Z",
+        "startedAt": "2026-12-20T06:09:48.913Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:06:39.384Z"
+        "priceObservedAt": "2026-12-20T06:09:54.165Z"
       },
       {
         "id": "pair-02-competitor",
@@ -219,17 +219,17 @@
         "seller": "PetDelux US",
         "productTitle": "iPaw Turkey Tendon for Dogs Value Pack, All Natural Human Grade Puppy Chew",
         "pageAsin": "B0DWMFGPH3",
-        "finalUrl": "https://www.amazon.com/dp/B0DWMFGPH3?th=1&language=en_US&currency=USD",
-        "monthlyBoughtText": "600+ bought in past month",
-        "monthlyBoughtLowerBound": 600,
+        "finalUrl": "https://www.amazon.com/dp/B0DWMFGPH3?th=1&psc=1&language=en_US&currency=USD",
+        "monthlyBoughtText": "700+ bought in past month",
+        "monthlyBoughtLowerBound": 700,
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:06:42.590Z",
-        "startedAt": "2026-12-19T06:06:36.794Z",
+        "scrapedAt": "2026-12-20T06:10:20.556Z",
+        "startedAt": "2026-12-20T06:10:14.776Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:06:42.590Z"
+        "priceObservedAt": "2026-12-20T06:10:20.556Z"
       },
       {
         "id": "pair-02-own",
@@ -249,17 +249,17 @@
         "seller": "JASPER PET CARE PRODUCTS, INC.",
         "productTitle": "VITADAY Turkey Tendon for Dogs, USA-Sourced, Strips, 3 oz, Pack of 5",
         "pageAsin": "B0H5JPQKKT",
-        "finalUrl": "https://www.amazon.com/dp/B0H5JPQKKT?th=1&psc=1&language=en_US&currency=USD",
+        "finalUrl": "https://www.amazon.com/dp/B0H5JPQKKT?th=1&language=en_US&currency=USD",
         "monthlyBoughtText": "100+ bought in past month",
         "monthlyBoughtLowerBound": 100,
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:07:11.878Z",
-        "startedAt": "2026-12-19T06:07:06.647Z",
+        "scrapedAt": "2026-12-20T06:10:44.055Z",
+        "startedAt": "2026-12-20T06:10:38.824Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:07:11.878Z"
+        "priceObservedAt": "2026-12-20T06:10:44.055Z"
       },
       {
         "id": "pair-03-competitor",
@@ -279,17 +279,17 @@
         "seller": "PetDelux US",
         "productTitle": "iPaw Turkey Tendon for Dogs Bulk Pack, SQF-Certified Production Process",
         "pageAsin": "B0F4WN2333",
-        "finalUrl": "https://www.amazon.com/dp/B0F4WN2333?th=1&psc=1&language=en_US&currency=USD",
+        "finalUrl": "https://www.amazon.com/dp/B0F4WN2333?th=1&language=en_US&currency=USD",
         "monthlyBoughtText": "50+ bought in past month",
         "monthlyBoughtLowerBound": 50,
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:08:15.078Z",
-        "startedAt": "2026-12-19T06:08:09.587Z",
+        "scrapedAt": "2026-12-20T06:11:04.890Z",
+        "startedAt": "2026-12-20T06:10:59.221Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:08:15.078Z"
+        "priceObservedAt": "2026-12-20T06:11:04.890Z"
       },
       {
         "id": "pair-03-own",
@@ -315,11 +315,11 @@
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:08:21.088Z",
-        "startedAt": "2026-12-19T06:08:15.741Z",
+        "scrapedAt": "2026-12-20T06:11:07.349Z",
+        "startedAt": "2026-12-20T06:11:01.852Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:08:21.088Z"
+        "priceObservedAt": "2026-12-20T06:11:07.349Z"
       },
       {
         "id": "pair-04-competitor",
@@ -339,17 +339,17 @@
         "seller": "PetDelux US",
         "productTitle": "iPaw Turkey Tendon for Dogs, All Natural Human Grade Puppy Chew, Bone",
         "pageAsin": "B0DSKK95GQ",
-        "finalUrl": "https://www.amazon.com/dp/B0DSKK95GQ?th=1&psc=1&language=en_US&currency=USD",
+        "finalUrl": "https://www.amazon.com/dp/B0DSKK95GQ?th=1&language=en_US&currency=USD",
         "monthlyBoughtText": "700+ bought in past month",
         "monthlyBoughtLowerBound": 700,
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:08:06.624Z",
-        "startedAt": "2026-12-19T06:08:01.065Z",
+        "scrapedAt": "2026-12-20T06:11:52.913Z",
+        "startedAt": "2026-12-20T06:11:47.724Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:08:06.624Z"
+        "priceObservedAt": "2026-12-20T06:11:52.913Z"
       },
       {
         "id": "pair-04-own",
@@ -369,17 +369,17 @@
         "seller": "JASPER PET CARE PRODUCTS, INC.",
         "productTitle": "VITADAY Turkey Tendon for Dogs, USA-Sourced, Bone (S), Pack of 4",
         "pageAsin": "B0DNF21SYR",
-        "finalUrl": "https://www.amazon.com/dp/B0DNF21SYR?th=1&psc=1&language=en_US&currency=USD",
+        "finalUrl": "https://www.amazon.com/dp/B0DNF21SYR?th=1&language=en_US&currency=USD",
         "monthlyBoughtText": "400+ bought in past month",
         "monthlyBoughtLowerBound": 400,
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:08:52.382Z",
-        "startedAt": "2026-12-19T06:08:46.521Z",
+        "scrapedAt": "2026-12-20T06:12:17.533Z",
+        "startedAt": "2026-12-20T06:12:11.940Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:08:52.382Z"
+        "priceObservedAt": "2026-12-20T06:12:17.533Z"
       },
       {
         "id": "pair-05-competitor",
@@ -399,17 +399,17 @@
         "seller": "PetDelux US",
         "productTitle": "iPaw 10 Pcs Value Pack Turkey Tendons Bone for Dog, All Natural Human Grade",
         "pageAsin": "B0F139MJDQ",
-        "finalUrl": "https://www.amazon.com/dp/B0F139MJDQ?th=1&language=en_US&currency=USD",
+        "finalUrl": "https://www.amazon.com/dp/B0F139MJDQ?th=1&psc=1&language=en_US&currency=USD",
         "monthlyBoughtText": "300+ bought in past month",
         "monthlyBoughtLowerBound": 300,
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:08:59.927Z",
-        "startedAt": "2026-12-19T06:08:54.477Z",
+        "scrapedAt": "2026-12-20T06:12:14.641Z",
+        "startedAt": "2026-12-20T06:12:09.601Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:08:59.927Z"
+        "priceObservedAt": "2026-12-20T06:12:14.641Z"
       },
       {
         "id": "pair-05-own",
@@ -435,11 +435,11 @@
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:09:06.277Z",
-        "startedAt": "2026-12-19T06:09:00.623Z",
+        "scrapedAt": "2026-12-20T06:12:38.283Z",
+        "startedAt": "2026-12-20T06:12:32.578Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:09:06.277Z"
+        "priceObservedAt": "2026-12-20T06:12:38.283Z"
       },
       {
         "id": "pair-06-competitor",
@@ -459,17 +459,17 @@
         "seller": "PetDelux US",
         "productTitle": "iPaw 10 Pcs Value Pack Turkey Tendons Ring for Dog, All Natural Human Grade",
         "pageAsin": "B0F1385154",
-        "finalUrl": "https://www.amazon.com/dp/B0F1385154?th=1&psc=1&language=en_US&currency=USD",
+        "finalUrl": "https://www.amazon.com/dp/B0F1385154?th=1&language=en_US&currency=USD",
         "monthlyBoughtText": "5K+ bought in past month",
         "monthlyBoughtLowerBound": 5000,
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:09:33.455Z",
-        "startedAt": "2026-12-19T06:09:28.081Z",
+        "scrapedAt": "2026-12-20T06:12:59.609Z",
+        "startedAt": "2026-12-20T06:12:54.121Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:09:33.455Z"
+        "priceObservedAt": "2026-12-20T06:12:59.609Z"
       },
       {
         "id": "pair-06-own",
@@ -495,11 +495,11 @@
         "error": "",
         "currency": "USD",
         "locationValidation": "zip_10001",
-        "scrapedAt": "2026-12-19T06:10:10.593Z",
-        "startedAt": "2026-12-19T06:10:05.297Z",
+        "scrapedAt": "2026-12-20T06:13:01.787Z",
+        "startedAt": "2026-12-20T06:12:56.540Z",
         "scrapePass": "primary",
         "priceFreshness": "fresh",
-        "priceObservedAt": "2026-12-19T06:10:10.593Z"
+        "priceObservedAt": "2026-12-20T06:13:01.787Z"
       }
     ]
   }
